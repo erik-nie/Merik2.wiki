@@ -1,10 +1,13 @@
-**git**
+**git:**
 - git status
 - git add .
 - git commit -m "text"
 - git push
 
-Build:
+**branch:**
+get checkout -b midi-reader
+
+**Build:**
 - cd build
 - cmake ..
 - cmake --build .
