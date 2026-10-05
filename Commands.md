@@ -9,7 +9,7 @@ get checkout -b midi-reader
 
 **Build:**
 - cd build
-- cmake ..
-- cmake --build .
+- cmake .. -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+- cmake --build . --parallel 8 
 
 Run ./merik
