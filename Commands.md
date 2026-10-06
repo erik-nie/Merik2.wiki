@@ -13,3 +13,11 @@ get checkout -b midi-reader
 - cmake --build . --parallel 8 
 
 Run ./merik
+
+**Reset:**
+- rm -rf build
+- mkdir build
+- cd build
+
+**Switch branch:**
+- git switch main
